@@ -16,6 +16,7 @@ public class Main {
             System.out.println("2. Ver tecnologias");
             System.out.println("3. Ver informacion del proyecto");
             System.out.println("5. Ver asignaturas");
+            System.out.println("7. Ver informacion ampliada");
             System.out.println("0. Salir");
             System.out.print("Opcion: ");
 
@@ -24,7 +25,7 @@ public class Main {
             try {
                 opcion = Integer.parseInt(entrada);
 
-                if (opcion < 0 || opcion > 5) {
+                if (opcion < 0 || opcion > 7) {
                     System.out.println();
                     System.out.println("Debes introducir una opcion del menu.");
                     System.out.println();
@@ -55,6 +56,10 @@ public class Main {
 
                 case 5:
                     Asignaturas.mostrar();
+                    break;
+
+                case 7:
+                    InfoAmpliada.mostrar();
                     break;
 
                 case 0:
