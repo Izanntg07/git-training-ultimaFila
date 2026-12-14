@@ -7,7 +7,7 @@
 - Marc Peiró
 
 ## Objetivo
-Descripción: Aplicación para gestionar equipos de desarrollo.
+Descripción: Aplicación Java colaborativa para gestionar equipos de desarrollo.
 
 ## Funcionalidades
 - Menú
