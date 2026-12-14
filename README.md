@@ -7,7 +7,7 @@
 - Marc Peiró
 
 ## Objetivo
-Práctica de introducción al trabajo colaborativo con Git y GitHub.
+Descripción: Aplicación para gestionar equipos de desarrollo.
 
 ## Funcionalidades
 - Menú
