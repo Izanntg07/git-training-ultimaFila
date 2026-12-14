@@ -16,6 +16,7 @@ public class Main{
             System.out.println("1. Ver miembrosss");
             System.out.println("2. Ver tecnologiassss");
             System.out.println("3. Ver informacionnn del proyectoooo");
+            System.out.println("4. Ver estadisticas");
             System.out.println("0. Salir");
             System.out.print("Opcion: ");
 
@@ -35,6 +36,9 @@ public class Main{
                     break;
                 case 3:
                     Info.mostrar();
+                    break;
+                case 4:
+                    Estadisticas.mostrar();
                     break;
                 case 0:
                     System.out.println("ADIOS");
