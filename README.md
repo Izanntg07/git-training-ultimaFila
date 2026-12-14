@@ -7,7 +7,7 @@
 - Marc Peiró
 
 ## Objetivo
-Práctica de introducción al trabajo colaborativo con Git y GitHub.
+Descripción: Herramienta colaborativa desarrollada en Java.
 
 ## Funcionalidades
 - Menú
