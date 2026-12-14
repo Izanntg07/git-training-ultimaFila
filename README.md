@@ -7,7 +7,7 @@
 - Marc Peiró
 
 ## Objetivo
-Descripción: Herramienta colaborativa desarrollada en Java.
+Descripción: Aplicación Java colaborativa para gestionar equipos de desarrollo.
 
 ## Funcionalidades
 - Menú
