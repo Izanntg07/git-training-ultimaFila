@@ -58,6 +58,10 @@ public class Main {
                     Asignaturas.mostrar();
                     break;
 
+                case 6:
+                    Estadisticas.mostrar();
+                    break;
+
                 case 7:
                     InfoAmpliada.mostrar();
                     break;
